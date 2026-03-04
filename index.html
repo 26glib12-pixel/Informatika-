@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Проект по информатике</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #1abc9c;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #1abc9c;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #16a085;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Проект по информатике</h1>
+    <p>Основы компьютерных технологий</p>
+</header>
+
+<nav>
+    <a href="#about">Что такое информатика</a>
+    <a href="#history">История</a>
+    <a href="#future">Будущее</a>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>Что такое информатика?</h2>
+        <p>Информатика — это наука о способах хранения, обработки и передачи информации с помощью компьютеров.</p>
+    </div>
+</section>
+
+<section id="history">
+    <div class="card">
+        <h2>История развития</h2>
+        <p>Первые компьютеры появились в XX веке. Со временем технологии стали компактнее и мощнее.</p>
+    </div>
+</section>
+
+<section id="future">
+    <div class="card">
+        <h2>Будущее технологий</h2>
+        <p>Искусственный интеллект, робототехника и квантовые компьютеры — направления, которые активно развиваются.</p>
+        <button onclick="showMessage()">Нажми меня</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Проект ученика</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Спасибо за просмотр проекта!");
+    }
+</script>
+
+</body>
+</html>
